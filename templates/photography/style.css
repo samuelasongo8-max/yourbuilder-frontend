@@ -1,0 +1,46 @@
+.yb-photography,.yb-photography *{box-sizing:border-box}
+.yb-photography{--photo-black:#121313;--photo-paper:#1c1e1e;--photo-white:#f3f1e9;--photo-muted:#a8aaa4;--photo-accent:#d5b77b;color:var(--photo-white);background:var(--photo-black);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.yb-photography a,.yb-photography button{font:inherit}
+.photography-header{max-width:1440px;margin:auto;padding:21px 5vw;display:flex;align-items:center;gap:25px;border-bottom:1px solid #373a38}
+.photography-brand{color:var(--photo-white);font-size:.9rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;text-decoration:none}
+.photography-nav{display:flex;gap:20px;margin-left:auto}.photography-nav a{color:var(--photo-muted);font-size:.82rem;text-decoration:none}.photography-nav a:hover,.photography-nav a[aria-current=page]{color:var(--photo-accent)}
+.photography-menu{display:none;margin-left:auto;padding:8px 11px;color:var(--photo-white);border:1px solid #555;background:transparent}
+.photography-page{display:none}.photography-page.is-active{display:block}
+.photography-hero{position:relative;min-height:570px;display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden;background:#222624}.photography-hero.image-only{grid-template-columns:1fr}
+.photography-hero-copy{z-index:1;max-width:700px;padding:70px 4vw 70px max(5vw,calc((100vw - 1300px)/2))}
+.photography-kicker{display:block;margin:0 0 14px;color:var(--photo-accent);font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.photography-hero h1{margin:0 0 18px;font-family:Georgia,serif;font-size:clamp(3.2rem,7vw,7.8rem);font-weight:400;line-height:.9;letter-spacing:-.05em}
+.photography-hero-copy>p:not(.photography-kicker){max-width:510px;color:#c5c6bf;font-size:1.08rem}
+.photography-hero>img{width:100%;height:100%;min-height:570px;object-fit:cover;filter:saturate(.72)}
+.photography-button{display:inline-block;margin-top:18px;padding:10px 0;color:var(--photo-accent);font-size:.84rem;font-weight:700;text-decoration:none;border-bottom:1px solid var(--photo-accent)}
+.photography-gallery{max-width:1440px;margin:auto;padding:76px 5vw}
+.photography-gallery>header{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.photography-gallery h2,.photography-services h2{margin:0;font-family:Georgia,serif;font-size:clamp(2rem,4vw,3.8rem);font-weight:400}
+.photography-filters{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}
+.photography-filters button{padding:7px 12px;color:var(--photo-muted);background:transparent;border:1px solid #494c49;cursor:pointer}
+.photography-filters button[aria-pressed=true]{color:var(--photo-black);background:var(--photo-accent);border-color:var(--photo-accent)}
+.photography-grid{columns:3 240px;column-gap:14px}.photography-frame{position:relative;break-inside:avoid;margin:0 0 14px;overflow:hidden;background:var(--photo-paper)}
+.photography-frame img{display:block;width:100%;min-height:190px;max-height:520px;object-fit:cover;transition:transform .35s ease}
+.photography-frame:hover img{transform:scale(1.025)}.photography-frame-tall img{min-height:350px}
+.photography-frame figcaption{padding:14px 16px;display:flex;flex-direction:column}.photography-frame figcaption strong{font-family:Georgia,serif;font-size:1.05rem;font-weight:400}
+.photography-frame figcaption span{color:var(--photo-muted);font-size:.82rem}.photography-no-image{height:220px;background:linear-gradient(135deg,#3b403d,#252927)}
+.photography-frame[hidden]{display:none}
+.photography-services{padding:65px 5vw;background:var(--photo-paper)}.photography-services>.photography-kicker,.photography-services>h2{max-width:1200px;margin-left:auto;margin-right:auto}
+.photography-service-list{max-width:1200px;margin:24px auto 0;border-top:1px solid #484b48}
+.photography-service-list article{padding:18px 0;display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #484b48}
+.photography-service-list h3{margin:0;font-family:Georgia,serif;font-size:1.3rem;font-weight:400}.photography-service-list p{margin:4px 0 0;color:var(--photo-muted)}
+.photography-service-list strong{color:var(--photo-accent);white-space:nowrap}
+.photography-about{max-width:1100px;margin:auto;padding:70px 6vw;text-align:center}.photography-about p{margin:0;font-family:Georgia,serif;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.35}
+.photography-note{max-width:1200px;margin:auto;padding:44px 5vw;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;border-top:1px solid #373a38}.photography-note.image-only{grid-template-columns:1fr}
+.photography-note img{width:100%;max-height:360px;object-fit:cover}.photography-note h2{font-family:Georgia,serif;font-size:2rem;font-weight:400}.photography-note p{color:var(--photo-muted);white-space:pre-line}
+.photography-footer{padding:70px 25px;text-align:center;background:#090a0a}.photography-footer h2{margin:0 0 12px;font-family:Georgia,serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:400}
+.photography-footer a{color:var(--photo-accent)}.photography-footer p{color:var(--photo-muted)}
+.photography-empty{padding:60px;text-align:center;color:var(--photo-muted)}
+.photography-footer-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:18px}.photography-footer-nav a{text-decoration:none}
+@media(max-width:720px){.photography-header{padding:16px 20px}.photography-menu{display:block}.photography-nav{display:none;position:absolute;z-index:4;top:60px;left:0;right:0;padding:16px 20px;flex-direction:column;background:#171919;border-bottom:1px solid #373a38}.photography-nav.is-open{display:flex}.photography-hero{grid-template-columns:1fr;min-height:0}.photography-hero-copy{padding:60px 24px}.photography-hero>img{height:340px;min-height:0}.photography-gallery{padding:54px 20px}.photography-gallery>header{align-items:start;flex-direction:column}.photography-grid{columns:2 150px;column-gap:9px}.photography-frame{margin-bottom:9px}.photography-frame img{min-height:150px}.photography-frame-tall img{min-height:250px}.photography-services{padding:50px 22px}.photography-note{padding:38px 22px;grid-template-columns:1fr}.photography-about{padding:52px 24px}}
+.yb-photography :focus-visible{outline:3px solid color-mix(in srgb,var(--photo-accent) 72%,transparent);outline-offset:3px}
+.photography-nav a,.photography-button{transition:color .2s ease,background .2s ease,transform .2s ease,opacity .2s ease}
+.photography-frame{overflow:hidden}
+.photography-frame img{transition:transform .45s cubic-bezier(.2,.75,.25,1),filter .45s ease}
+.photography-frame:hover img{transform:scale(1.035);filter:saturate(1.08)}
+@media(prefers-reduced-motion:reduce){.yb-photography,.yb-photography *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}.photography-frame:hover img{transform:none}}

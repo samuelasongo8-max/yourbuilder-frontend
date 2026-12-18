@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Standalone Business template preview">
+  <title>Business Template Preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="business-preview"></div>
+  <script src="../public-content.js"></script>
+  <script src="renderer.js"></script>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const sample = {
+        site: { name: "Harbor & Field", about: "We help ambitious teams turn complex operations into clear, measurable progress.", contact: { email: "hello@harbor.example", location: "Nairobi, Kenya" }, location: "Nairobi, Kenya" },
+        navigation: { activePageId: "home", items: [{ id: "home", name: "Home", active: true }, { id: "about", name: "About", active: false }], pages: [
+          { id: "home", name: "Home", hero: { title: "Build the next chapter with confidence", text: "Practical strategy and thoughtful delivery for businesses ready to grow.", button: "Talk to our team", image: { url: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1600&q=80" } }, sections: [{ title: "Clarity that creates momentum", text: "From first question to final delivery, our work keeps people aligned and moving.", image: { url: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=80" } }, { title: "A partner for the long term", text: "We combine commercial thinking with dependable execution.", image: { url: null } }] },
+          { id: "about", name: "About", hero: { title: "Experience with a human approach", text: "Meet a team that makes complicated work easier to act on.", button: "Contact us", image: { url: null } }, sections: [] }
+        ] },
+        activeTemplateData: { products: [{ id: "product-1", name: "Growth planning", description: "A focused roadmap for your next stage.", imageKey: "product-1" }, { id: "product-2", name: "Delivery support", description: "Hands-on support that keeps priorities moving.", imageKey: "" }] },
+        legacy: { services: "Strategy, operations and delivery support." },
+        footer: { text: "© 2026 Harbor & Field", email: "hello@harbor.example", location: "Nairobi, Kenya" }
+      };
+      const result = window.YourBuilderBusinessTemplate.renderTemplate(sample, { imageUrls: { "product-1": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80" } });
+      document.getElementById("business-preview").innerHTML = result.html;
+      window.YourBuilderBusinessTemplateScript?.initBusinessTemplate(document);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "id": "photography",
+  "name": "Photography",
+  "version": "1.0.0",
+  "category": "photography",
+  "access": "premium",
+  "description": "Visual studio",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

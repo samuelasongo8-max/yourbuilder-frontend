@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Template Preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="portfolio-preview"></div>
+  <script src="../public-content.js"></script>
+  <script src="renderer.js"></script>
+  <script src="script.js"></script>
+  <script>
+    const preview = {
+      contractVersion: 1,
+      template: { id: "portfolio", version: "1.0.0", valid: true },
+      site: { name: "Maya Okafor", about: "I design thoughtful digital experiences and visual systems for ambitious teams.", contact: { email: "hello@maya.example", location: "Lagos, Nigeria" }, location: "Lagos, Nigeria" },
+      navigation: { activePageId: "home", items: [{ id: "home", name: "Home" }, { id: "work", name: "Work" }], pages: [
+        { id: "home", name: "Home", hero: { title: "Designing ideas into impact.", text: "Independent designer and creative partner for products, brands and people with something meaningful to say.", button: "Start a conversation", image: { url: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80" } }, sections: [{ id: "plain", title: "A considered approach", text: "From first sketch to final system, I bring clarity, curiosity and care to every collaboration.", image: { url: null } }] },
+        { id: "work", name: "Work", hero: { title: "Selected work", text: "A few recent projects across digital products and visual identity.", button: "Get in touch", image: { url: "" } }, sections: [] }
+      ] },
+      page: null,
+      activeTemplateData: { professionalTitle: "Product designer & visual storyteller", skills: [{ id: "skill-1", name: "Product strategy", level: "Advanced" }, { id: "skill-2", name: "Visual identity", level: "Advanced" }], projects: [{ id: "project-1", title: "Atlas workspace", description: "A calmer way for distributed teams to plan their work.", url: "https://example.com", image: { url: "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80" }, imageKey: "atlas" }], experience: [{ id: "experience-1", role: "Independent designer", organization: "Self-employed", description: "Partnering with growing teams on product and brand direction." }] },
+      footer: { text: "© 2026 Maya Okafor", email: "hello@maya.example", location: "Lagos, Nigeria" }
+    };
+    const result = YourBuilderPortfolioTemplate.renderTemplate(preview);
+    document.getElementById("portfolio-preview").innerHTML = result.html;
+    document.querySelector("head").insertAdjacentHTML("beforeend", "<style>" + result.css + "</style>");
+    YourBuilderPortfolioTemplateScript.initPortfolioTemplate(document);
+  </script>
+</body>
+</html>

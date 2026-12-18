@@ -1,0 +1,43 @@
+.yb-school,.yb-school *{box-sizing:border-box}
+.yb-school{--edu-ink:#18334b;--edu-blue:#1d5576;--edu-gold:#d6a64c;--edu-paper:#f4f6f7;--edu-muted:#657786;--edu-line:#d8e0e5;color:var(--edu-ink);background:#fff;font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.yb-school a,.yb-school button{font:inherit}
+.school-topline{padding:7px 5vw;color:#eaf1f5;background:var(--edu-ink);font-size:.73rem;text-align:right}
+.school-header{max-width:1280px;margin:auto;padding:17px 30px;display:flex;align-items:center;gap:25px;border-bottom:1px solid var(--edu-line)}
+.school-brand{display:flex;align-items:center;gap:12px;color:var(--edu-ink);font-weight:800;text-decoration:none}
+.school-brand small{display:block;color:var(--edu-muted);font-size:.68rem;font-weight:500;letter-spacing:.06em}
+.school-crest{width:42px;height:48px;display:grid;place-items:center;color:#fff;background:var(--edu-blue);clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%);font-family:Georgia,serif;font-size:1.35rem}
+.school-nav{display:flex;gap:8px;margin-left:auto}.school-nav a{padding:9px 13px;color:var(--edu-muted);font-size:.84rem;text-decoration:none}
+.school-nav a:hover,.school-nav a[aria-current=page]{color:var(--edu-blue);background:#eaf1f4}
+.school-menu{display:none;padding:8px 12px;color:var(--edu-ink);background:#fff;border:1px solid var(--edu-line)}
+.school-page{display:none}.school-page.is-active{display:block}
+.school-hero{max-width:1280px;margin:0 auto;padding:54px 30px 64px;display:grid;grid-template-columns:1fr .9fr;gap:42px;align-items:center}.school-hero.image-only{grid-template-columns:1fr}
+.school-hero-copy{padding:24px 0}.school-kicker{display:block;color:var(--edu-blue);font-size:.7rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.school-hero h1{max-width:650px;margin:12px 0 16px;font-family:Georgia,serif;font-size:clamp(2.7rem,5.3vw,5.2rem);font-weight:500;line-height:1.02}
+.school-hero-copy>p:not(.school-kicker){max-width:570px;color:var(--edu-muted);font-size:1.1rem}
+.school-hero>img{width:100%;height:390px;object-fit:cover;border-radius:4px 70px 4px 4px}
+.school-button{display:inline-block;margin-top:12px;padding:12px 20px;color:#fff;background:var(--edu-blue);font-weight:700;text-decoration:none}
+.school-programmes,.school-facilities,.school-people{padding:60px max(30px,calc((100vw - 1200px)/2))}
+.school-programmes{background:var(--edu-paper)}.school-programmes header,.school-facilities header,.school-people header{margin-bottom:24px}
+.school-programmes h2,.school-facilities h2,.school-people h2,.school-notices h2{margin:4px 0 0;font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:500}
+.school-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.school-card{overflow:hidden;background:#fff;border:1px solid var(--edu-line)}
+.school-card img{display:block;width:100%;height:185px;object-fit:cover}.school-card>div{padding:19px}
+.school-card h3{margin:0 0 7px;font-size:1.04rem}.school-card p{margin:0;color:var(--edu-muted);white-space:pre-line}
+.school-staff{display:flex;align-items:center;gap:16px;padding:15px}.school-staff img{width:68px;height:68px;flex:none;border-radius:50%}.school-staff>div{padding:0}
+.school-notices{padding:60px max(30px,calc((100vw - 1200px)/2));color:#fff;background:var(--edu-blue)}
+.school-notices .school-kicker{color:#f0cb78}.school-notices h2{margin-bottom:22px}
+.school-notice-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.school-notice{padding:22px;color:var(--edu-ink);background:#fff;border-left:4px solid var(--edu-gold)}
+.school-notice h3{margin:0 0 6px}.school-notice p{margin:0;color:var(--edu-muted)}
+.school-story{max-width:1180px;margin:auto;padding:48px 30px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.school-story.image-only{grid-template-columns:1fr}
+.school-story img{width:100%;max-height:340px;object-fit:cover}.school-story h2{font-family:Georgia,serif;font-size:2rem;font-weight:500}.school-story p{color:var(--edu-muted)}
+.school-footer{padding:45px max(30px,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;gap:30px;color:#fff;background:var(--edu-ink)}
+.school-footer .school-kicker{color:#f0cb78}.school-footer h2{margin:4px 0;font-family:Georgia,serif;font-size:2rem;font-weight:500}.school-footer a{color:#fff}.school-footer p{margin:6px 0}
+.school-empty{padding:60px;text-align:center;color:var(--edu-muted)}
+.school-footer-nav{display:flex;flex-direction:column;gap:9px;min-width:140px}.school-footer-nav a{text-decoration:none}
+@media(max-width:740px){.school-header{padding:14px 18px}.school-menu{display:block;margin-left:auto}.school-nav{display:none;position:absolute;z-index:4;top:104px;left:12px;right:12px;padding:10px;flex-direction:column;background:#fff;border:1px solid var(--edu-line)}.school-nav.is-open{display:flex}.school-nav a{padding:12px}.school-hero{padding:42px 22px;grid-template-columns:1fr}.school-hero>img{height:290px}.school-programmes,.school-facilities,.school-people,.school-notices{padding:46px 22px}.school-story{padding:38px 22px;grid-template-columns:1fr}.school-footer{padding:38px 22px;flex-direction:column}}
+.yb-school :focus-visible{outline:3px solid color-mix(in srgb,var(--edu-blue) 65%,transparent);outline-offset:3px}
+.school-nav a,.school-button{transition:color .2s ease,background .2s ease,transform .2s ease,box-shadow .2s ease}
+.school-hero>img{box-shadow:0 18px 40px rgba(24,51,75,.14)}
+.school-crest{filter:drop-shadow(0 5px 9px rgba(24,51,75,.15))}
+@media(prefers-reduced-motion:reduce){.yb-school,.yb-school *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}

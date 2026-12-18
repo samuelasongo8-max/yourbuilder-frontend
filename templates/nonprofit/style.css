@@ -1,0 +1,71 @@
+@import url("partners.css");
+@import url("stats.css");
+
+.yb-nonprofit,.yb-nonprofit *{box-sizing:border-box}
+.yb-nonprofit{--np-ink:#18392f;--np-muted:#60756d;--np-leaf:#1e6b50;--np-coral:#db755d;--np-paper:#f6f5ef;--np-line:#dfe6dc;--np-teal:#063b40;--np-orange:#ed7d35;color:var(--np-ink);background:var(--np-paper);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.yb-nonprofit a,.yb-nonprofit button{font:inherit}
+.nonprofit-header{position:sticky;top:0;z-index:10;width:100%;padding:12px 30px;background:var(--np-teal);color:#fff}
+.nonprofit-header-inner{position:relative;display:flex;align-items:center;gap:26px;width:min(100%,1320px);min-height:64px;margin:auto}
+.nonprofit-brand{display:flex;align-items:center;gap:12px;flex:none;min-width:0;max-width:360px;color:#fff;font-size:1.04rem;font-weight:800;letter-spacing:.02em;line-height:1.2;text-decoration:none}
+.nonprofit-brand img{display:block;flex:none;width:auto;height:auto;max-width:110px;max-height:48px;object-fit:contain;object-position:left center}
+.nonprofit-brand-name{display:block;min-width:0;max-width:230px;overflow-wrap:anywhere}
+.nonprofit-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(7px,1.3vw,20px);margin-left:auto}
+.nonprofit-nav>a,.nonprofit-nav-dropdown>summary{display:flex;align-items:center;gap:7px;padding:10px 0;color:#fff;font-size:clamp(.65rem,.82vw,.78rem);font-weight:750;letter-spacing:.055em;text-decoration:none;white-space:nowrap}
+.nonprofit-nav>a:not(.nonprofit-donate):hover,.nonprofit-nav-dropdown>summary:hover{color:#f3b284}
+.nonprofit-nav-dropdown{position:relative}
+.nonprofit-nav-dropdown>summary{list-style:none;cursor:pointer}
+.nonprofit-nav-dropdown>summary::-webkit-details-marker{display:none}
+.nonprofit-nav-dropdown>summary::after{width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;content:"";transform:rotate(45deg) translateY(-2px)}
+.nonprofit-submenu{position:absolute;top:100%;left:-14px;z-index:12;display:none;min-width:190px;padding:8px;background:#fff;box-shadow:0 12px 28px #001c2080}
+.nonprofit-nav-dropdown[open] .nonprofit-submenu{display:grid}
+.nonprofit-submenu a{padding:9px 10px;color:var(--np-teal);font-size:.84rem;text-decoration:none}
+.nonprofit-submenu a:hover,.nonprofit-submenu a[aria-current=page]{background:#e8f0ee}
+.nonprofit-nav .nonprofit-donate{justify-content:center;min-width:102px;padding:11px 16px;background:var(--np-orange);color:#fff;font-size:.75rem;font-weight:850;letter-spacing:.08em}
+.nonprofit-nav .nonprofit-donate:hover{background:#d96325}
+.nonprofit-menu{display:none;padding:9px 12px;border:1px solid #ffffff80;background:transparent;color:#fff}
+.nonprofit-page{display:none}.nonprofit-page.is-active{display:block}
+.nonprofit-hero{display:flex;align-items:center;min-height:clamp(540px,66vw,760px);padding:70px max(7vw,30px);background-color:#164b4b;background-image:linear-gradient(90deg,rgba(0,35,39,.8) 0%,rgba(0,35,39,.56) 48%,rgba(0,35,39,.12) 100%),var(--nonprofit-hero-image,none);background-position:center;background-size:cover;color:#fff}
+.nonprofit-hero-copy{width:min(100%,720px);padding:18px 0}
+.nonprofit-kicker{display:block;margin:0 0 12px;color:var(--np-leaf);font-size:.73rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.nonprofit-hero .nonprofit-kicker{color:#f0b37e}
+.nonprofit-hero h1{max-width:780px;margin:0 0 20px;font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:clamp(3.2rem,8vw,7.3rem);font-weight:900;line-height:.96;letter-spacing:-.045em;text-transform:uppercase;white-space:pre-line}
+.nonprofit-hero-copy>p:not(.nonprofit-kicker){max-width:590px;color:#fff;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.65}
+.nonprofit-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:16px;padding:10px 23px;border:2px solid #fff;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.08em;text-transform:uppercase;transition:background .15s,color .15s}
+.nonprofit-cta:hover{background:#fff;color:var(--np-teal)}
+.nonprofit-purpose{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--np-line);border-block:1px solid var(--np-line)}
+.nonprofit-purpose article{padding:44px max(30px,calc((100vw - 1160px)/2));background:#e9eee5;scroll-margin-top:96px}
+.nonprofit-purpose article+article{padding-left:44px;background:#fff}
+.nonprofit-purpose span{color:var(--np-coral);font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.nonprofit-purpose h2,.nonprofit-programmes h2,.nonprofit-impact h2,.nonprofit-team h2{margin:8px 0 14px;font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:500;line-height:1.1}
+.nonprofit-purpose p,.nonprofit-card p,.nonprofit-story p{margin:0;color:var(--np-muted);white-space:pre-line}
+.nonprofit-programmes,.nonprofit-team{max-width:1220px;margin:auto;padding:74px 30px;scroll-margin-top:96px}
+.nonprofit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.nonprofit-card{overflow:hidden;background:#fff;border:1px solid var(--np-line)}
+.nonprofit-card img{display:block;width:100%;height:210px;object-fit:cover}
+.nonprofit-card-copy{padding:22px}.nonprofit-card h3{margin:0 0 8px;font-size:1.12rem}
+.nonprofit-impact{padding:72px max(30px,calc((100vw - 1160px)/2));color:#fff;background:var(--np-ink);scroll-margin-top:96px}
+.nonprofit-impact .nonprofit-kicker{color:#e4a393}.nonprofit-impact .nonprofit-card{color:var(--np-ink)}
+.nonprofit-person{display:flex;align-items:center;gap:16px;padding:16px}.nonprofit-person img{width:72px;height:72px;flex:none;border-radius:50%}
+.nonprofit-person .nonprofit-card-copy{padding:0}.nonprofit-person h3{margin:0}
+.nonprofit-story{max-width:1160px;margin:0 auto;padding:54px 30px;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;border-top:1px solid var(--np-line)}.nonprofit-story.image-only{grid-template-columns:1fr}
+.nonprofit-story img{width:100%;max-height:360px;object-fit:cover}.nonprofit-story h2{margin:0 0 12px;font-family:Georgia,serif;font-size:2rem;font-weight:500}
+.nonprofit-footer{position:relative;padding:48px max(30px,calc((100vw - 1160px)/2));display:grid;grid-template-columns:minmax(0,1.2fr) minmax(180px,1fr) minmax(180px,.8fr);gap:30px;color:#fff;background:var(--np-teal);scroll-margin-top:96px}
+.nonprofit-anchor{position:absolute;top:0;scroll-margin-top:96px}
+.nonprofit-footer-logo{display:inline-flex;align-items:center;min-height:48px;color:#fff;font-size:1.04rem;font-weight:800;text-decoration:none}
+.nonprofit-footer-logo img{display:block;width:auto;height:auto;max-width:190px;max-height:48px;object-fit:contain;object-position:left center}
+.nonprofit-footer-copyright{margin:18px 0 0;color:#d1dedb;font-size:.8rem}
+.nonprofit-footer h2{margin:0 0 12px;color:#fff;font-family:inherit;font-size:1rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.nonprofit-footer-nav{display:grid;justify-items:start;gap:7px}
+.nonprofit-footer-nav a,.nonprofit-footer-contact a{color:#fff;text-decoration:none}
+.nonprofit-footer-nav a:hover,.nonprofit-footer-contact a:hover{text-decoration:underline}
+.nonprofit-footer-contact p{margin:8px 0;color:#d1dedb}
+.nonprofit-footer-contact a{display:inline-block}
+.nonprofit-empty{padding:60px;text-align:center;color:var(--np-muted)}
+.yb-nonprofit :focus-visible{outline:3px solid #ffbd7d;outline-offset:3px}
+@media(max-width:1000px){.nonprofit-header{padding:10px 20px}.nonprofit-header-inner{gap:16px}.nonprofit-brand{max-width:165px}.nonprofit-brand img{max-width:155px;max-height:44px}.nonprofit-nav{gap:10px}.nonprofit-nav>a,.nonprofit-nav-dropdown>summary{font-size:.64rem;letter-spacing:.025em}.nonprofit-nav .nonprofit-donate{min-width:86px;padding:10px 12px}}
+@media(max-width:860px){.nonprofit-header{padding:10px 20px}.nonprofit-header-inner{min-height:58px}.nonprofit-brand{max-width:190px}.nonprofit-brand img{max-width:175px;max-height:46px}.nonprofit-menu{display:block;margin-left:auto;cursor:pointer}.nonprofit-nav{position:absolute;top:calc(100% + 10px);left:0;right:0;display:none;align-items:stretch;flex-direction:column;gap:0;margin:0;padding:10px;background:var(--np-teal);box-shadow:0 14px 28px #001c2066}.nonprofit-nav.is-open{display:flex}.nonprofit-nav>a,.nonprofit-nav-dropdown>summary{justify-content:space-between;padding:12px 10px;font-size:.78rem}.nonprofit-nav-dropdown{border-top:1px solid #ffffff26}.nonprofit-submenu{position:static;min-width:0;margin:0 8px 8px;background:#fff;box-shadow:none}.nonprofit-nav .nonprofit-donate{justify-content:center;margin-top:8px}.nonprofit-hero{min-height:600px;padding:62px 7vw;background-position:center 45%}}
+@media(max-width:860px){.nonprofit-footer{grid-template-columns:minmax(0,1fr) minmax(180px,1fr)}.nonprofit-footer-contact{grid-column:1/-1}}
+@media(max-width:600px){.nonprofit-header{padding:8px 16px}.nonprofit-header-inner{min-height:54px}.nonprofit-brand{max-width:160px}.nonprofit-brand img{max-width:150px;max-height:42px}.nonprofit-menu{padding:8px 10px}.nonprofit-nav{top:calc(100% + 8px)}.nonprofit-hero{min-height:560px;padding:46px 22px;background-position:60% center}.nonprofit-hero h1{font-size:clamp(2.8rem,13vw,4.6rem)}.nonprofit-hero-copy>p:not(.nonprofit-kicker){font-size:1rem}.nonprofit-purpose{grid-template-columns:1fr}.nonprofit-purpose article,.nonprofit-purpose article+article{padding:30px 22px}.nonprofit-programmes,.nonprofit-team{padding:50px 22px}.nonprofit-impact{padding:50px 22px}.nonprofit-story{padding:40px 22px;grid-template-columns:1fr}.nonprofit-footer{padding:38px 22px;grid-template-columns:1fr}.nonprofit-footer-contact{grid-column:auto}}
+
+@media(max-width:1100px){.nonprofit-header-inner{gap:12px}.nonprofit-brand{flex:1 1 auto;max-width:calc(100% - 64px);gap:9px}.nonprofit-brand img{max-width:96px;max-height:46px}.nonprofit-brand-name{max-width:none;font-size:.92rem}.nonprofit-menu{display:block;flex:none;margin-left:auto;cursor:pointer}.nonprofit-nav{position:absolute;top:calc(100% + 10px);left:0;right:0;display:none;align-items:stretch;flex-direction:column;gap:0;margin:0;padding:10px;background:var(--np-teal);box-shadow:0 14px 28px #001c2066}.nonprofit-nav.is-open{display:flex}.nonprofit-nav>a,.nonprofit-nav-dropdown>summary{justify-content:space-between;padding:12px 10px;font-size:.78rem}.nonprofit-nav-dropdown{border-top:1px solid #ffffff26}.nonprofit-submenu{position:static;min-width:0;margin:0 8px 8px;background:#fff;box-shadow:none}.nonprofit-nav .nonprofit-donate{justify-content:center;margin-top:8px}}
+@media(max-width:600px){.nonprofit-brand{max-width:calc(100% - 64px);gap:8px}.nonprofit-brand img{max-width:64px;max-height:38px}.nonprofit-brand-name{font-size:.88rem;line-height:1.15}}

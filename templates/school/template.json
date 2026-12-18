@@ -1,0 +1,12 @@
+{
+  "id": "school",
+  "name": "School",
+  "version": "1.0.0",
+  "category": "education",
+  "access": "premium",
+  "description": "Learning institution",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

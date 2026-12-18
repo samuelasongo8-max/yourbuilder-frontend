@@ -1,0 +1,12 @@
+{
+  "id": "portfolio",
+  "name": "Portfolio",
+  "version": "1.0.0",
+  "category": "portfolio",
+  "access": "premium",
+  "description": "A refined portfolio design for professionals and creative work.",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

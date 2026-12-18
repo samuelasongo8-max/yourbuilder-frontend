@@ -1,0 +1,12 @@
+{
+  "id": "nonprofit",
+  "name": "Nonprofit",
+  "version": "1.0.0",
+  "category": "nonprofit",
+  "access": "free",
+  "description": "Community impact",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

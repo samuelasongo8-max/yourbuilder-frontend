@@ -1,0 +1,12 @@
+{
+  "id": "hotel",
+  "name": "Hotel",
+  "version": "1.0.0",
+  "category": "hospitality",
+  "access": "premium",
+  "description": "Accommodation",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

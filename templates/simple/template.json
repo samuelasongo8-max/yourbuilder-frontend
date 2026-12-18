@@ -1,0 +1,12 @@
+{
+  "id": "simple",
+  "name": "Simple",
+  "version": "1.0.0",
+  "category": "general",
+  "access": "free",
+  "description": "A clean single-column design for straightforward websites.",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

@@ -1,0 +1,38 @@
+.yb-business, .yb-business * { box-sizing: border-box; }
+.yb-business { --biz-ink:#132238; --biz-muted:#64748b; --biz-blue:#1261a0; --biz-dark:#0b1f33; --biz-gold:#e5a93d; --biz-surface:#fff; --biz-soft:#eef4f8; --biz-border:#d8e3ec; }
+.yb-business { scroll-behavior:smooth; }
+.yb-business { margin:0; color:var(--biz-ink); background:var(--biz-soft); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.6; }
+.yb-business a,.yb-business button { font:inherit; color:inherit; }
+.business-site { min-height:100vh; }
+.business-header { background:var(--biz-dark); color:#fff; }
+.business-header-inner { width:min(1160px,calc(100% - 40px)); min-height:78px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+.business-brand { display:flex; align-items:center; gap:11px; color:#fff; text-decoration:none; font-weight:800; letter-spacing:-.02em; }
+.business-brand-mark { display:grid; place-items:center; width:34px; height:34px; color:var(--biz-dark); background:var(--biz-gold); border-radius:7px; }
+.business-nav { display:flex; gap:8px; align-items:center; }
+.business-nav a { padding:9px 13px; color:#cbd8e5; text-decoration:none; border-radius:5px; }
+.business-nav a:hover,.business-nav a[aria-current=page] { color:#fff; background:rgba(255,255,255,.12); }
+.business-menu { display:none; color:#fff; border:1px solid #49627a; background:transparent; border-radius:5px; padding:8px 11px; cursor:pointer; }
+.business-main { width:min(1160px,calc(100% - 40px)); margin:auto; padding:30px 0 60px; }
+.business-page { display:none; } .business-page.is-active { display:block; animation:business-in .25s ease-out; }
+.business-hero { position:relative; isolation:isolate; min-height:460px; padding:clamp(46px,8vw,100px); display:flex; align-items:center; overflow:hidden; color:#fff; background:linear-gradient(125deg,#1261a0,#0b1f33); }
+.business-hero.has-image { background-size:cover; background-position:center; } .business-hero:before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(5,20,38,.9),rgba(5,20,38,.24)); }
+.business-hero-copy { max-width:700px; } .business-eyebrow { margin:0 0 10px; color:var(--biz-gold); font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+.business-hero h1 { margin:0 0 17px; font-size:clamp(2.4rem,6vw,5.2rem); line-height:1.02; letter-spacing:-.06em; } .business-hero p:not(.business-eyebrow) { max-width:620px; color:#e7eef5; font-size:1.1rem; }
+.business-button { display:inline-flex; margin-top:14px; padding:12px 21px; color:var(--biz-dark); background:var(--biz-gold); border-radius:5px; text-decoration:none; font-weight:800; }
+.business-about,.business-section,.business-services,.business-products,.business-contact { margin-top:30px; padding:clamp(25px,5vw,54px); background:var(--biz-surface); border:1px solid var(--biz-border); }
+.business-about h2,.business-section h2,.business-services h2,.business-products h2,.business-contact h2 { margin:0; font-size:clamp(1.6rem,3vw,2.7rem); line-height:1.12; letter-spacing:-.04em; } .business-about h2 { max-width:820px; }
+.business-section { display:grid; grid-template-columns:minmax(0,1fr) minmax(240px,.8fr); gap:38px; align-items:center; } .business-section:not(.has-image) { display:block; } .business-section.image-only { grid-template-columns:1fr; }
+.business-section-copy p,.business-services>p,.business-contact p { color:var(--biz-muted); white-space:pre-line; } .business-section-image { width:100%; max-height:350px; object-fit:cover; border-radius:4px; display:block; }
+.business-section-heading { margin-bottom:20px; } .business-services>p { max-width:800px; margin-bottom:0; }
+.business-product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; } .business-product { display:flex; flex-direction:column; overflow:hidden; border:1px solid var(--biz-border); background:#f8fafc; } .business-product img { width:100%; height:170px; object-fit:cover; } .business-product>div { padding:20px; } .business-product h3 { margin:0 0 8px; } .business-product p { margin:0; color:var(--biz-muted); }
+.business-contact { color:#fff; background:var(--biz-blue); border-color:var(--biz-blue); } .business-contact p { color:#dcecf8; } .business-contact a,.business-footer a { color:inherit; font-weight:700; }
+.business-footer { padding:30px 20px 44px; color:#b8c7d5; background:var(--biz-dark); text-align:center; } .business-footer p { margin:5px; } .business-empty { padding:40px; text-align:center; color:var(--biz-muted); }
+.business-footer-nav { display:flex; justify-content:center; flex-wrap:wrap; gap:14px; margin-top:18px; }
+.business-footer-nav a { color:inherit; text-decoration:none; }
+@keyframes business-in { from { opacity:.35; transform:translateY(5px); } to { opacity:1; transform:none; } }
+@media (max-width:700px) { .business-header-inner,.business-main { width:min(100% - 28px,1160px); } .business-menu { display:inline-flex; } .business-nav { display:none; position:absolute; z-index:30; top:78px; left:14px; right:14px; padding:10px; flex-direction:column; align-items:stretch; background:var(--biz-dark); border:1px solid #49627a; } .business-nav.is-open { display:flex; } .business-nav a { padding:12px; } .business-hero { min-height:390px; padding:35px 25px; } .business-section { display:block; } .business-section-image { margin-top:24px; max-height:270px; } }
+.yb-business :focus-visible{outline:3px solid color-mix(in srgb,var(--biz-gold) 70%,transparent);outline-offset:3px}
+.business-button{border-radius:8px;box-shadow:0 8px 22px rgba(229,169,61,.2);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.business-button:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(229,169,61,.28)}
+.business-section,.business-services,.business-products,.business-contact{box-shadow:0 12px 32px rgba(11,31,51,.045)}
+@media(prefers-reduced-motion:reduce){.yb-business,.yb-business *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}

@@ -1,0 +1,12 @@
+{
+  "id": "church",
+  "name": "Church",
+  "version": "1.0.0",
+  "category": "faith",
+  "access": "premium",
+  "description": "Church ministry",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

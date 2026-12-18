@@ -1,0 +1,12 @@
+{
+  "id": "real-estate",
+  "name": "Real Estate",
+  "version": "1.0.0",
+  "category": "real-estate",
+  "access": "premium",
+  "description": "Property agency",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

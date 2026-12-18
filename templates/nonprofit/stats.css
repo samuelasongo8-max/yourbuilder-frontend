@@ -1,0 +1,86 @@
+.nonprofit-stats {
+  padding: 76px max(24px, calc((100vw - 1120px) / 2));
+  background: #fff;
+  color: #333;
+  text-align: center;
+}
+
+.nonprofit-stats h2 {
+  margin: 0 0 38px;
+  color: #e8912d;
+  font-family: Oswald, "Arial Narrow", sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.nonprofit-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+
+.nonprofit-stat-value {
+  display: block;
+  color: #333;
+  font-family: Oswald, "Arial Narrow", sans-serif;
+  font-size: 80px;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.nonprofit-stat p {
+  margin: 12px 0 0;
+  color: #333;
+  font-family: Oswald, "Arial Narrow", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+@media (max-width: 860px) {
+  .nonprofit-stats {
+    padding: 60px 30px;
+  }
+
+  .nonprofit-stats h2 {
+    font-size: 44px;
+  }
+
+  .nonprofit-stat-value {
+    font-size: 62px;
+  }
+
+  .nonprofit-stat p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .nonprofit-stats {
+    padding: 48px 22px;
+  }
+
+  .nonprofit-stats h2 {
+    margin-bottom: 28px;
+    font-size: 34px;
+  }
+
+  .nonprofit-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .nonprofit-stat-value {
+    font-size: 48px;
+  }
+
+  .nonprofit-stat p {
+    margin-top: 8px;
+    font-size: 16px;
+  }
+}

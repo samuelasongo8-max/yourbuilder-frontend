@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Standalone Simple template preview">
+  <title>Simple Template Preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="simple-preview"></div>
+  <script src="../public-content.js"></script>
+  <script src="renderer.js"></script>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const sample = {
+        site: {
+          name: "Northstar Studio",
+          about: "A clear, welcoming website for a growing organization.",
+          contact: { email: "hello@example.com", location: "Nairobi, Kenya" },
+          location: "Nairobi, Kenya"
+        },
+        navigation: {
+          activePageId: "home",
+          items: [
+            { id: "home", name: "Home", active: true },
+            { id: "about", name: "About", active: false }
+          ],
+          pages: [
+            { id: "home", name: "Home", hero: { title: "Build something people remember", text: "A polished starting point for your next idea.", button: "Get in touch", image: { url: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80" } }, sections: [{ title: "A section with an image", text: "Images can support the story without taking over the page.", image: { url: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=80" } }, { title: "A text-first section", text: "When no image is provided, the text uses the full available width.", image: { url: null } }] },
+            { id: "about", name: "About", hero: { title: "About our work", text: "A second page can be shown without rebuilding the design.", button: "Contact", image: { url: null } }, sections: [] }
+          ]
+        },
+        footer: { text: "© 2026 Northstar Studio", email: "hello@example.com", location: "Nairobi, Kenya" }
+      };
+      const result = window.YourBuilderSimpleTemplate.renderTemplate(sample, {
+        css: "",
+        javascript: ""
+      });
+      document.getElementById("simple-preview").innerHTML = result.html;
+      window.YourBuilderSimpleTemplateScript?.initSimpleTemplate(document);
+    })();
+  </script>
+</body>
+</html>

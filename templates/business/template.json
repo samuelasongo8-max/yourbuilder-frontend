@@ -1,0 +1,12 @@
+{
+  "id": "business",
+  "name": "Business",
+  "version": "1.0.0",
+  "category": "business",
+  "access": "premium",
+  "description": "A professional design for companies and service providers.",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

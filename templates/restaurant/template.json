@@ -1,0 +1,12 @@
+{
+  "id": "restaurant",
+  "name": "Restaurant",
+  "version": "1.0.0",
+  "category": "restaurant",
+  "access": "premium",
+  "description": "Warm dining",
+  "entry": "index.html",
+  "stylesheet": "style.css",
+  "script": "script.js",
+  "renderer": "renderer.js"
+}

@@ -1,0 +1,43 @@
+.yb-real-estate,.yb-real-estate *{box-sizing:border-box}
+.yb-real-estate{--estate-ink:#172d32;--estate-muted:#647579;--estate-teal:#176c68;--estate-lime:#d8e6d9;--estate-paper:#f2f5f2;--estate-line:#d8e1de;color:var(--estate-ink);background:#fff;font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.yb-real-estate a,.yb-real-estate button{font:inherit}
+.real-estate-header{max-width:1360px;margin:auto;padding:17px 30px;display:flex;align-items:center;gap:22px;border-bottom:1px solid var(--estate-line)}
+.real-estate-brand{display:flex;align-items:center;gap:11px;color:var(--estate-ink);font-weight:800;letter-spacing:-.03em;text-decoration:none}
+.real-estate-brand small{display:block;color:var(--estate-muted);font-size:.68rem;font-weight:500;letter-spacing:0}
+.real-estate-mark{width:37px;height:37px;display:grid;place-items:center;color:#fff;background:var(--estate-teal);font-family:Georgia,serif;font-size:1.2rem}
+.real-estate-nav{display:flex;gap:10px;margin-left:auto}.real-estate-nav a{padding:9px 13px;color:var(--estate-muted);font-size:.83rem;text-decoration:none}
+.real-estate-nav a:hover,.real-estate-nav a[aria-current=page]{color:var(--estate-teal);background:var(--estate-paper)}
+.real-estate-menu{display:none;padding:8px 11px;color:var(--estate-ink);background:#fff;border:1px solid var(--estate-line)}
+.real-estate-page{display:none}.real-estate-page.is-active{display:block}
+.real-estate-hero{position:relative;min-height:500px;display:grid;grid-template-columns:1fr .95fr;align-items:center;background:var(--estate-paper)}.real-estate-hero.image-only{grid-template-columns:1fr}
+.real-estate-hero-copy{max-width:710px;padding:64px 4vw 64px max(30px,calc((100vw - 1300px)/2))}
+.real-estate-kicker{display:block;margin-bottom:12px;color:var(--estate-teal);font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.real-estate-hero h1{max-width:660px;margin:0 0 17px;font-size:clamp(2.8rem,5.7vw,5.8rem);line-height:.98;letter-spacing:-.055em}
+.real-estate-hero-copy>p:not(.real-estate-kicker){max-width:520px;color:var(--estate-muted);font-size:1.08rem}
+.real-estate-hero>img{width:100%;height:100%;min-height:500px;object-fit:cover}
+.real-estate-button{display:inline-block;margin-top:12px;padding:12px 18px;color:#fff;background:var(--estate-teal);font-weight:700;text-decoration:none}
+.real-estate-properties{padding:65px 5vw;background:#fff}.real-estate-properties>header,.real-estate-team>.real-estate-kicker,.real-estate-team>h2{max-width:1280px;margin-left:auto;margin-right:auto}
+.real-estate-properties h2,.real-estate-team h2{margin:4px 0 25px;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em}
+.real-estate-listings{max-width:1280px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.real-estate-listing{overflow:hidden;background:#fff;border:1px solid var(--estate-line);box-shadow:0 9px 24px rgba(23,45,50,.06)}
+.real-estate-listing>img,.real-estate-photo-placeholder{display:block;width:100%;height:230px;object-fit:cover;background:linear-gradient(135deg,#d9e3df,#aabbb5)}
+.real-estate-listing-info{padding:20px}.real-estate-listing-location{color:var(--estate-teal);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.real-estate-listing h3{margin:6px 0;font-size:1.18rem}.real-estate-listing p{color:var(--estate-muted);font-size:.9rem}
+.real-estate-listing-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;border-top:1px solid var(--estate-line)}
+.real-estate-listing-bottom strong{font-size:1.1rem}.real-estate-listing-bottom a{padding:8px 12px;color:#fff;background:var(--estate-teal);font-size:.78rem;text-decoration:none}
+.real-estate-team{padding:60px 5vw;background:var(--estate-paper)}.real-estate-agent-list{max-width:1280px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.real-estate-agent{display:flex;align-items:center;gap:15px;padding:16px;background:#fff;border:1px solid var(--estate-line)}
+.real-estate-agent img{width:66px;height:66px;flex:none;border-radius:50%;object-fit:cover}.real-estate-agent h3{margin:0}.real-estate-agent p{margin:3px 0;color:var(--estate-muted);font-size:.85rem}.real-estate-agent a{color:var(--estate-teal);font-size:.85rem}
+.real-estate-story{max-width:1180px;margin:auto;padding:46px 30px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.real-estate-story.image-only{grid-template-columns:1fr}
+.real-estate-story img{width:100%;max-height:350px;object-fit:cover}.real-estate-story h2{font-size:2rem}.real-estate-story p{color:var(--estate-muted)}
+.real-estate-footer{padding:48px max(30px,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;gap:28px;color:#fff;background:var(--estate-ink)}
+.real-estate-footer .real-estate-kicker{color:#a7d2c2}.real-estate-footer h2{margin:4px 0;font-size:2rem}.real-estate-footer a{color:#fff}.real-estate-footer p{margin:6px 0;color:#d0d9d8}
+.real-estate-empty{padding:60px;text-align:center;color:var(--estate-muted)}
+.real-estate-footer-nav{display:flex;flex-direction:column;gap:9px;min-width:140px}.real-estate-footer-nav a{text-decoration:none}
+@media(max-width:740px){.real-estate-header{padding:14px 18px}.real-estate-menu{display:block;margin-left:auto}.real-estate-nav{display:none;position:absolute;z-index:4;top:69px;left:12px;right:12px;padding:12px;flex-direction:column;background:#fff;border:1px solid var(--estate-line)}.real-estate-nav.is-open{display:flex}.real-estate-hero{grid-template-columns:1fr}.real-estate-hero-copy{padding:48px 23px}.real-estate-hero>img{min-height:300px;height:300px}.real-estate-properties,.real-estate-team{padding:46px 20px}.real-estate-story{padding:38px 22px;grid-template-columns:1fr}.real-estate-footer{padding:40px 22px;flex-direction:column}}
+.yb-real-estate :focus-visible{outline:3px solid color-mix(in srgb,var(--estate-teal) 60%,transparent);outline-offset:3px}
+.real-estate-nav a,.real-estate-button{transition:color .2s ease,background .2s ease,transform .2s ease,box-shadow .2s ease}
+.real-estate-listing{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.real-estate-listing:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--estate-teal) 45%,var(--estate-line));box-shadow:0 17px 34px rgba(23,45,50,.12)}
+.real-estate-listing>img{transition:transform .4s ease}.real-estate-listing:hover>img{transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){.yb-real-estate,.yb-real-estate *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}.real-estate-listing:hover,.real-estate-listing:hover>img{transform:none}}
